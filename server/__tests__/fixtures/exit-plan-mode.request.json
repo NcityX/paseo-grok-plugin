@@ -1,0 +1,10 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "method": "_x.ai/exit_plan_mode",
+  "params": {
+    "sessionId": "01a0b259-979b-7750-a663-7dea8ce31d78",
+    "toolCallId": "call-45123ac2-6a41-4a0f-a306-82533f62516e-1",
+    "planContent": null
+  }
+}

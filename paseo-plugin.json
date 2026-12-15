@@ -1,0 +1,8 @@
+{
+  "id": "grok-plugin",
+  "name": "Grok Plugin",
+  "description": "Native Grok CLI provider for Paseo, with plan and question cards, permission modes, and session resume.",
+  "requirements": {
+    "paseo": ">=0.8.0"
+  }
+}

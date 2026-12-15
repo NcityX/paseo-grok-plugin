@@ -1,0 +1,52 @@
+{
+  "name": "paseo-grok-plugin",
+  "version": "0.2.2",
+  "description": "Native Grok (xAI Grok CLI) provider plugin for Paseo: plan/question cards, per-model reasoning effort, permission modes, session resume.",
+  "license": "MIT",
+  "author": "NcityX",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NcityX/paseo-grok-plugin.git"
+  },
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "grok",
+    "xai",
+    "acp"
+  ],
+  "files": [
+    "paseo-plugin.json",
+    "icon.svg",
+    "index.server.ts",
+    "index.client.tsx",
+    "server/**/*.ts",
+    "!server/__tests__/**",
+    "client/**/*.ts",
+    "client/**/*.tsx",
+    "shared/**/*.ts",
+    "OVERVIEW.md",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test server/__tests__/*.test.ts"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.9.0",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/node": "^22.20.3",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "tsx": "^4.23.13",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}

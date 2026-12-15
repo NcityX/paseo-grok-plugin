@@ -1,0 +1,14 @@
+node_modules/
+dist/
+tools/captures/
+.DS_Store
+*.log
+.env
+.env.*
+.verify-*.ts
+.schema-check*.ts
+.e2e*.ts
+.e2e*.mts
+.n.ts
+# Local experiment: forks a real Grok session and runs rewind; not shipped.
+tools/rewind-probe.ts

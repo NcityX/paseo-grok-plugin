@@ -1,0 +1,13 @@
+<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <!-- Angular geometric X-like mark for Grok integration -->
+  <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+    <!-- Upper left to lower right diagonal -->
+    <line x1="6" y1="6" x2="18" y2="18"/>
+    <!-- Upper right to lower left diagonal -->
+    <line x1="18" y1="6" x2="6" y2="18"/>
+    <!-- Left triangle accent -->
+    <line x1="6" y1="6" x2="12" y2="12"/>
+    <!-- Right triangle accent -->
+    <line x1="18" y1="18" x2="12" y2="12"/>
+  </g>
+</svg>

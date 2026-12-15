@@ -1,0 +1,69 @@
+{
+  "jsonrpc": "2.0",
+  "method": "session/update",
+  "params": {
+    "sessionId": "01a0b319-ba61-72a1-9000-f13b2d86f90b",
+    "update": {
+      "sessionUpdate": "tool_call_update",
+      "toolCallId": "call-9f86b4e6-9629-4e63-8265-320065c13105-2",
+      "status": "completed",
+      "content": [
+        {
+          "type": "diff",
+          "path": "/tmp/grok-probe-dKCK6b/hello.txt",
+          "oldText": "",
+          "newText": "hi\n",
+          "_meta": {
+            "details": [
+              {
+                "old_string": "",
+                "old_line": 1,
+                "new_string": "hi\n",
+                "new_line": 1,
+                "context_before": "",
+                "context_after": "",
+                "line_prefix": ""
+              }
+            ]
+          }
+        }
+      ],
+      "rawOutput": {
+        "type": "SearchReplace",
+        "EditsApplied": {
+          "old_string": "",
+          "new_string": "hi\n",
+          "tool_output_for_prompt": "The file /tmp/grok-probe-dKCK6b/hello.txt has been created successfully.",
+          "tool_output_for_prompt_concise": "The file /tmp/grok-probe-dKCK6b/hello.txt has been created.",
+          "absolute_path": "/tmp/grok-probe-dKCK6b/hello.txt",
+          "edits": {
+            "details": [
+              {
+                "old_string": "",
+                "old_line": 1,
+                "new_string": "hi\n",
+                "new_line": 1,
+                "context_before": "",
+                "context_after": "",
+                "line_prefix": ""
+              }
+            ]
+          }
+        }
+      }
+    },
+    "_meta": {
+      "totalTokens": 19509,
+      "eventId": "01a0b319-ba61-72a1-9000-f13b2d86f90b-134",
+      "agentTimestampMs": 1789711224147,
+      "promptId": "8d9103f7-00ae-4caf-a47d-c2c87434a057",
+      "streamStartMs": 1789711213608,
+      "turnStartMs": 1789711203102,
+      "updateType": "ToolCallUpdate",
+      "updateParams": {
+        "toolCallId": "call-9f86b4e6-9629-4e63-8265-320065c13105-2",
+        "status": "Completed"
+      }
+    }
+  }
+}
